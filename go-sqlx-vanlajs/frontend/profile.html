@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي - GoCommerce</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">GoCommerce</a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="products.html" class="nav-link">المنتجات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="cart.html" class="nav-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link" id="login-link">تسجيل الدخول</a>
+                        </li>
+                        <li class="nav-item user-menu" id="user-menu" style="display: none;">
+                            <a href="#" class="nav-link">
+                                <i class="fas fa-user"></i>
+                                <span id="user-name"></span>
+                            </a>
+                            <ul class="dropdown">
+                                <li><a href="profile.html" class="active">الملف الشخصي</a></li>
+                                <li><a href="orders.html">طلباتي</a></li>
+                                <li><a href="#" id="logout-link">تسجيل الخروج</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <section class="profile-section">
+            <div class="container">
+                <h1 class="section-title">الملف الشخصي</h1>
+
+                <div class="profile-container">
+                    <!-- Profile Sidebar -->
+                    <div class="profile-sidebar">
+                        <div class="profile-user">
+                            <div class="profile-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3 id="profile-name">اسم المستخدم</h3>
+                            <p id="profile-email">user@example.com</p>
+                        </div>
+
+                        <div class="profile-menu">
+                            <div class="profile-menu-item active" data-tab="personal-info">
+                                <i class="fas fa-user"></i>
+                                <span>المعلومات الشخصية</span>
+                            </div>
+                            <div class="profile-menu-item" data-tab="change-password">
+                                <i class="fas fa-lock"></i>
+                                <span>تغيير كلمة المرور</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Content -->
+                    <div class="profile-content">
+                        <!-- Personal Info Tab -->
+                        <div class="profile-tab active" id="personal-info-tab">
+                            <h2>المعلومات الشخصية</h2>
+                            <form id="profile-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="first_name" class="form-label">الاسم الأول</label>
+                                        <input type="text" id="first_name" class="form-control" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last_name" class="form-label">الاسم الأخير</label>
+                                        <input type="text" id="last_name" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">البريد الإلكتروني</label>
+                                        <input type="email" id="email" class="form-control" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">رقم الهاتف</label>
+                                        <input type="tel" id="phone" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="address" class="form-label">العنوان</label>
+                                    <textarea id="address" class="form-control" rows="3"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">حفظ التغييرات</button>
+                            </form>
+                        </div>
+
+                        <!-- Change Password Tab -->
+                        <div class="profile-tab" id="change-password-tab">
+                            <h2>تغيير كلمة المرور</h2>
+                            <form id="password-form">
+                                <div class="form-group">
+                                    <label for="current_password" class="form-label">كلمة المرور الحالية</label>
+                                    <input type="password" id="current_password" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="new_password" class="form-label">كلمة المرور الجديدة</label>
+                                    <input type="password" id="new_password" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="confirm_password" class="form-label">تأكيد كلمة المرور الجديدة</label>
+                                    <input type="password" id="confirm_password" class="form-control" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">تغيير كلمة المرور</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GoCommerce</h3>
+                    <p>متجر إلكتروني احترافي يوفر أفضل المنتجات بأسعار تنافسية</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@gocommerce.com</li>
+                        <li><i class="fas fa-phone"></i> +966 12 345 6789</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GoCommerce. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

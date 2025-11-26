@@ -1,0 +1,2 @@
+2025/10/12 22:42:06 failed to listen: listen tcp4 :3000: bind: address already in use
+exit status 1

@@ -1,0 +1,10 @@
+database:
+  driver: "postgres"
+  host: "localhost"
+  port: "5433"
+  user: "gocommerce_user"
+  password: "secure_password"
+  dbname: "gocommerce"
+  sslmode: "disable"
+jwt:
+  secret: "a-very-secret-key"

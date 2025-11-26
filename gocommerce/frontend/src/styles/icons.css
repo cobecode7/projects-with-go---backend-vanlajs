@@ -1,0 +1,112 @@
+/* أنماط الأيقونات لتطبيق GoCommerce */
+
+/* أيقونات الشبكات الاجتماعية */
+.icon-facebook::before {
+  content: "f";
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+.icon-twitter::before {
+  content: "𝕏";
+}
+
+.icon-instagram::before {
+  content: "📷";
+}
+
+/* أيقونات المعلومات */
+.icon-location::before {
+  content: "📍";
+  margin-left: 0.5rem;
+}
+
+.icon-phone::before {
+  content: "📞";
+  margin-left: 0.5rem;
+}
+
+.icon-email::before {
+  content: "✉️";
+  margin-left: 0.5rem;
+}
+
+/* أيقونات التقييم */
+.rating-stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  color: #ddd;
+}
+
+.star.filled {
+  color: #ffc107;
+}
+
+/* أيقونات السلة */
+.cart-icon {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* أيقونات التنقل */
+.menu-icon::before {
+  content: "☰";
+}
+
+.close-icon::before {
+  content: "✕";
+}
+
+/* أيقونات الحالة */
+.loading-icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.success-icon::before {
+  content: "✓";
+  color: #28a745;
+}
+
+.error-icon::before {
+  content: "✕";
+  color: #dc3545;
+}
+
+.warning-icon::before {
+  content: "⚠";
+  color: #ffc107;
+}
+
+.info-icon::before {
+  content: "ℹ";
+  color: #17a2b8;
+}

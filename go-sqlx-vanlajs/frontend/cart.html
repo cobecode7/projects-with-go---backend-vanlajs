@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السلة - GoCommerce</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">GoCommerce</a>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="products.html" class="nav-link">المنتجات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="cart.html" class="nav-link active">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link" id="login-link">تسجيل الدخول</a>
+                        </li>
+                        <li class="nav-item user-menu" id="user-menu" style="display: none;">
+                            <a href="#" class="nav-link">
+                                <i class="fas fa-user"></i>
+                                <span id="user-name"></span>
+                            </a>
+                            <ul class="dropdown">
+                                <li><a href="profile.html">الملف الشخصي</a></li>
+                                <li><a href="orders.html">طلباتي</a></li>
+                                <li><a href="#" id="logout-link">تسجيل الخروج</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <section class="cart-section">
+            <div class="container">
+                <h1 class="section-title">السلة</h1>
+
+                <div class="cart-container">
+                    <!-- Cart Items -->
+                    <div class="cart-items">
+                        <div id="cart-items">
+                            <!-- Cart items will be loaded here by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Cart Summary -->
+                    <div class="cart-summary">
+                        <h2>ملخص الطلب</h2>
+                        <div class="cart-summary-row">
+                            <span>المجموع:</span>
+                            <span id="cart-total">0.00 ريال</span>
+                        </div>
+                        <div class="cart-summary-row">
+                            <span>الشحن:</span>
+                            <span>15.00 ريال</span>
+                        </div>
+                        <div class="cart-summary-row total">
+                            <span>الإجمالي:</span>
+                            <span id="cart-grand-total">15.00 ريال</span>
+                        </div>
+
+                        <div class="cart-actions">
+                            <a href="products.html" class="btn btn-secondary">متابعة التسوق</a>
+                            <button id="checkout-btn" class="btn btn-primary">إتمام الطلب</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>إتمام الطلب</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="shipping_address" class="form-label">عنوان الشحن</label>
+                        <textarea id="shipping_address" class="form-control" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="payment_method" class="form-label">طريقة الدفع</label>
+                        <select id="payment_method" class="form-control" required>
+                            <option value="">اختر طريقة الدفع</option>
+                            <option value="cash_on_delivery">الدفع عند الاستلام</option>
+                            <option value="credit_card">بطاقة ائتمانية</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary">تأكيد الطلب</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GoCommerce</h3>
+                    <p>متجر إلكتروني احترافي يوفر أفضل المنتجات بأسعار تنافسية</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@gocommerce.com</li>
+                        <li><i class="fas fa-phone"></i> +966 12 345 6789</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GoCommerce. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+database:
+  driver: "sqlite"
+  host: ""
+  port: ""
+  user: ""
+  password: ""
+  dbname: "./gocommerce.db"
+  sslmode: ""
+jwt:
+  secret: "a-very-secret-key"
